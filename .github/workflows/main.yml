@@ -71,6 +71,7 @@ on:
           - SukiSU-Ultra
           - KowSU
           - FinaSU
+          - YuSU
           - No Root
           - All (KernelSU-Next + KernelSU + BakaSU)
         default: All (KernelSU-Next + KernelSU + BakaSU)
